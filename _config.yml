@@ -5,3 +5,4 @@ exclude:
   - scripts
   - private
   - README.md
+  - CLAUDE.md
