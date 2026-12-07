@@ -16,6 +16,7 @@
   --card-shadow-pink: 0px 8px 32px 0px rgba(239, 181, 243, 0.55);
   --card-shadow-gray: 0px 8px 16px 0px rgba(213, 213, 213, 0.5);
   --card-shadow-green: 0px 8px 32px 0px rgba(147, 174, 135, 0.55);
+  --card-shadow-orange: 0px 8px 32px 0px rgba(242, 174, 0, 0.4);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -339,6 +340,7 @@ nav a.active,
 .project-card.shadow-pink  { box-shadow: var(--card-shadow-pink); }
 .project-card.shadow-gray  { box-shadow: var(--card-shadow-gray); }
 .project-card.shadow-green { box-shadow: var(--card-shadow-green); }
+.project-card.shadow-orange { box-shadow: var(--card-shadow-orange); }
 
 .card-nda {
   position: relative;
@@ -1310,4 +1312,387 @@ img.zoomable:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px
   .component-row:nth-child(even) { grid-template-columns: 1fr; gap: 20px; --reveal-x: 0; --reveal-y: 28px; }
   .component-row img,
   .component-row:nth-child(even) img { order: 2; }
+}
+
+/* ═══════ PERSONA RESEARCH (work/buraco-personas) ═══════
+   A research case study with no app screens: its visuals are built in HTML.
+   Persona colors match the research decks: green = Denise / Dedicated + Control,
+   yellow = Ester / Spontaneity + Dedicated, blue = Carlos / Casual + Control + Spontaneity.
+   Set --c (strong) and --soft (tint) with .tone-green / .tone-yellow / .tone-blue. */
+.tone-green  { --c: #6BBF1F; --soft: #E8F6D9; }
+.tone-yellow { --c: #F2AE00; --soft: #FFF1CC; }
+.tone-blue   { --c: #00AEEF; --soft: #D9F3FD; }
+
+/* Hero: three persona cards rising from the hero's bottom edge, which clips them */
+.hero-personas {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 8px;
+  width: 100%;
+  height: min(478px, 42.7vw);
+  margin-top: 40px;
+  padding-inline: 16px;
+}
+.hero-persona {
+  flex: 0 1 280px; /* all three the same size, so their tops line up */
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(38, 38, 38, 0.2);
+  text-align: center;
+  padding-bottom: 48px;
+  translate: 0 16px; /* the hero's edge hides the bottom 16px, below the tag */
+}
+.hero-persona img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.hero-persona .persona-tag { white-space: nowrap; } /* one line, so every card is the same height */
+.hero-persona strong { display: block; font-size: 22px; font-weight: 800; margin-top: 14px; }
+.persona-tag {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--soft);
+  border: 1px solid var(--c);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+/* One bar split in two parts, e.g. matches against bots vs online.
+   Each <span> sets its share with --v. */
+.split-bar {
+  display: flex;
+  max-width: 720px;
+  margin-top: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #E0B44A;
+  font-size: 14px;
+  font-weight: 700;
+}
+.split-bar span {
+  flex: 0 0 var(--v);
+  padding: 8px 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background: #fff;
+}
+.split-bar span:first-child { background: #F2AE00; color: #3D2600; }
+
+/* Numbered process steps in a row (a column on phones) */
+.process-steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 32px;
+  counter-reset: step;
+}
+.process-steps li {
+  counter-increment: step;
+  background: rgba(217, 217, 217, 0.25);
+  border-radius: 12px;
+  padding: 20px;
+}
+.process-steps li::before {
+  content: counter(step, decimal-leading-zero);
+  display: block;
+  font-size: 14px;
+  font-weight: 900;
+  color: var(--step-color, var(--blue));
+  margin-bottom: 8px;
+}
+.process-steps strong { display: block; font-size: 17px; font-weight: 800; }
+.process-steps span { display: block; font-size: 15px; font-weight: 300; line-height: 1.5; margin-top: 4px; }
+
+/* Horizontal bars: label, bar (--v = share of the longest bar), value */
+.bar-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin-top: 24px;
+  max-width: 760px;
+}
+.bar-list li {
+  display: grid;
+  grid-template-columns: 200px 1fr 64px;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+}
+.bar-list .bar {
+  height: 20px;
+  width: var(--v);
+  min-width: 4px;
+  border-radius: 4px;
+  background: var(--bar-color, var(--blue));
+}
+.bar-list b { font-weight: 800; text-align: right; }
+
+/* Proto-persona cards */
+.proto-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 32px;
+}
+.proto-card {
+  border: 1px solid var(--light-gray);
+  border-radius: 12px;
+  padding: 20px;
+  background: #fff;
+}
+.proto-card small {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+.proto-card h3 { font-size: 22px; font-weight: 800; margin-top: 10px; }
+.proto-card .archetype { font-size: 15px; font-weight: 700; color: var(--proto-color, var(--blue)); }
+.proto-card p { font-size: 15px; line-height: 1.55; margin-top: 10px; }
+.proto-card q { font-style: italic; }
+
+.pull-quote {
+  border-left: 4px solid var(--quote-color, var(--blue));
+  padding-left: 20px;
+  margin-top: 32px;
+  max-width: 720px;
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.5;
+}
+.pull-quote cite { display: block; font-size: 14px; font-style: normal; font-weight: 300; margin-top: 8px; }
+
+/* "Where the labels landed" table */
+.shift-table {
+  border-collapse: collapse;
+  margin-top: 24px;
+  font-size: 16px;
+  width: 100%;
+  max-width: 760px;
+}
+.shift-table th,
+.shift-table td { text-align: left; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--light-gray); vertical-align: top; }
+.shift-table th { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.7; }
+.shift-table td:first-child { font-weight: 700; white-space: nowrap; }
+.chip {
+  display: inline-block;
+  margin: 2px 6px 2px 0;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--soft);
+  border: 1px solid var(--c);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* Axes chart: two crossing axes with the three clusters plotted on them.
+   Each .cluster and .dot is placed with --x / --y (% of the chart, from top-left). */
+.axis-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+  margin-top: 32px;
+}
+.axis-chart {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 1;
+  margin: 28px auto;
+}
+.axis-chart::before,
+.axis-chart::after {
+  content: "";
+  position: absolute;
+  background: rgba(255, 255, 255, 0.35);
+}
+.axis-chart::before { left: 50%; top: 0; bottom: 0; width: 2px; translate: -1px 0; }
+.axis-chart::after  { top: 50%; left: 0; right: 0; height: 2px; translate: 0 -1px; }
+.axis-label {
+  position: absolute;
+  font-size: 14px;
+  font-weight: 800;
+  color: #fff;
+  white-space: nowrap;
+}
+.axis-label--top    { top: -26px; left: 50%; translate: -50% 0; }
+.axis-label--bottom { bottom: -26px; left: 50%; translate: -50% 0; }
+.axis-label--left   { left: 0; top: 50%; translate: 0 -150%; }
+.axis-label--right  { right: 0; top: 50%; translate: 0 -150%; }
+.cluster {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  height: var(--h);
+  translate: -50% -50%;
+  rotate: var(--r, 0deg);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--c) 30%, transparent);
+  border: 2px solid var(--c);
+}
+.dot {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 16px;
+  height: 16px;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: var(--c);
+  border: 2px solid #fff;
+}
+.axis-defs { display: grid; gap: 20px; }
+.axis-defs dt { font-size: 17px; font-weight: 800; color: #fff; }
+.axis-defs dd { font-size: 16px; line-height: 1.55; color: #fff; opacity: 0.85; margin-top: 4px; }
+.cluster-legend {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+.cluster-legend li {
+  border-top: 4px solid var(--c);
+  padding-top: 12px;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.cluster-legend strong { display: block; font-size: 17px; font-weight: 800; }
+
+/* Persona cards: identity column + journey, needs, frustrations, wants, quote */
+.persona-list { display: grid; gap: 40px; margin-top: 32px; }
+.persona-card {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(38, 38, 38, 0.12);
+}
+.persona-id { background: var(--soft); text-align: center; padding-bottom: 24px; }
+.persona-id img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.persona-id h3 { font-size: 28px; font-weight: 800; margin-top: 16px; }
+.persona-id p { font-size: 15px; font-weight: 300; margin-top: 4px; padding-inline: 16px; }
+.persona-body { padding: 28px 32px 32px; }
+.persona-body > p { font-size: 17px; line-height: 1.65; }
+.persona-traits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.persona-traits div { border-radius: 10px; overflow: hidden; background: var(--trait-soft); }
+.persona-traits h4 {
+  font-size: 14px;
+  font-weight: 800;
+  padding: 8px 14px;
+  background: var(--trait-color);
+  color: var(--trait-text, #fff);
+}
+.persona-traits ul { list-style: none; padding: 12px 14px; display: grid; gap: 8px; font-size: 15px; line-height: 1.45; }
+.trait-needs { --trait-color: #2E9E4F; --trait-soft: #E3F5E8; }
+.trait-frustrations { --trait-color: #D9452F; --trait-soft: #FBE4E0; }
+.trait-wants { --trait-color: #F0A13A; --trait-soft: #FDEEDB; --trait-text: #3D2600; }
+.persona-quote {
+  margin-top: 24px;
+  font-size: 19px;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.45;
+  border-left: 4px solid var(--c);
+  padding-left: 16px;
+}
+
+/* A day with each persona: a 24h track with play sessions on it.
+   Each session: style="--s: start %; --w: width %" of the day. */
+.day-strips { display: grid; gap: 20px; margin-top: 32px; }
+.day-row {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr) 280px;
+  gap: 20px;
+  align-items: center;
+}
+.day-row > strong { font-size: 22px; font-weight: 800; text-align: right; }
+.day-row > p { font-size: 15px; line-height: 1.5; }
+.day-track {
+  position: relative;
+  height: 40px;
+  border-radius: 6px;
+  background: var(--soft);
+  background-image: repeating-linear-gradient(to right, transparent 0 calc(25% - 1px), rgba(60, 60, 60, 0.15) calc(25% - 1px) 25%);
+}
+.day-track i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--s);
+  width: var(--w);
+  min-width: 4px;
+  border-radius: 3px;
+  background: var(--c);
+}
+.day-hours {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr) 280px;
+  gap: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  opacity: 0.6;
+}
+.day-hours span { display: flex; justify-content: space-between; grid-column: 2; }
+
+/* Outcomes: three short cards */
+.outcome-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 32px;
+}
+.outcome-grid li {
+  background: rgba(217, 217, 217, 0.25);
+  border-radius: 12px;
+  padding: 24px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.outcome-grid strong { display: block; font-size: 18px; font-weight: 800; margin-bottom: 8px; }
+
+@media (max-width: 900px) {
+  .hero-personas { gap: 8px; height: auto; min-height: 240px; margin-top: 28px; }
+  .hero-persona { padding-bottom: 20px; translate: 0 8px; }
+  .hero-persona strong { font-size: 16px; }
+  .hero-persona .persona-tag { display: none; }
+  .process-steps,
+  .proto-grid,
+  .outcome-grid,
+  .cluster-legend,
+  .axis-layout,
+  .persona-traits { grid-template-columns: 1fr; }
+  .bar-list li { grid-template-columns: 1fr 56px; }
+  .split-bar span { white-space: normal; padding: 6px 8px; line-height: 1.3; }
+  .bar-list li > span { grid-column: 1 / -1; }
+  .persona-card { grid-template-columns: 1fr; }
+  .persona-id { display: grid; grid-template-columns: 112px 1fr; align-items: center; text-align: left; padding: 0; }
+  .persona-id img { height: 100%; }
+  .persona-id > div { padding: 16px; }
+  .persona-id h3 { margin-top: 0; }
+  .persona-id p { padding-inline: 0; }
+  .persona-body { padding: 20px; }
+  .day-row,
+  .day-hours { grid-template-columns: 1fr; gap: 8px; }
+  .day-row > strong { text-align: left; }
+  .day-hours span { grid-column: 1; }
+  .day-hours { display: none; }
+  .axis-label--left,
+  .axis-label--right { font-size: 13px; }
 }

@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>When the Data Said Bots — Paulo Sabino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,300&display=fallback" rel="stylesheet" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" href="/images/icons/icon-512.png" type="image/png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/images/icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body style="--accent: #F2AE00; --accent-contrast: #3D2600">
+
+  <!-- HEADER -->
+  <header id="top" tabindex="-1">
+    <div class="container">
+      <div class="header-inner fade-up">
+        <a href="/" class="header-brand" style="text-decoration:none">
+          <div class="avatar-wrap">
+            <img src="/images/profile-picture.png" alt="Paulo Sabino" />
+            <span class="online-dot"></span>
+          </div>
+          <div class="brand-text">
+            <h1>Paulo Sabino</h1>
+            <p>UI/UX Designer</p>
+          </div>
+        </a>
+        <nav>
+          <a href="/" class="active" aria-current="true">Work</a>
+          <a href="/about/">About</a>
+          <a href="/articles/">Articles</a>
+          <a href="/socials/">Socials</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO: the three personas instead of phone screens -->
+  <div class="hero" style="--hero-color: #F2AE00; view-transition-name: project-br">
+    <div class="hero-title fade-up">
+      <h2>When the Data Said Bots</h2>
+      <p>Finding out who actually plays Buraco 🃏</p>
+    </div>
+
+    <div class="hero-personas" aria-hidden="true">
+      <div class="hero-persona tone-green">
+        <img src="/images/projects/br/denise.jpg" alt="" />
+        <strong>Denise</strong>
+        <span class="persona-tag">Dedicated + Control</span>
+      </div>
+      <div class="hero-persona tone-yellow">
+        <img src="/images/projects/br/ester.jpg" alt="" />
+        <strong>Ester</strong>
+        <span class="persona-tag">Spontaneity + Dedicated</span>
+      </div>
+      <div class="hero-persona tone-blue">
+        <img src="/images/projects/br/carlos.jpg" alt="" />
+        <strong>Carlos</strong>
+        <span class="persona-tag">Casual + Control + Spontaneity</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- OVERVIEW + ROLE -->
+  <section>
+    <div class="container">
+      <div class="overview-grid reveal">
+        <div class="overview">
+          <h2 class="section-title">Overview</h2>
+          <div class="body-text">
+            <p>Buraco Jogatina is Gazeus' biggest game: a traditional Brazilian card game with over 400k daily active users and more than 10 million downloads.</p>
+            <p>After our Play with Friends remake didn't take off, we realized we had been designing for the players we assumed we had. In early 2021 we set out to find out who actually plays Buraco, and why so many of them would rather play against bots.</p>
+            <p>I worked on every step, from the surveys and proto-personas to recruiting, interviews, synthesis and the final personas, alongside our UI/UX Lead, producer and game designer.</p>
+          </div>
+        </div>
+        <div class="role">
+          <h2 class="section-title">Role</h2>
+          <div class="role-card">
+            <img src="/images/projects/fm/company-logo.png" alt="Gazeus Games" />
+            <div class="role-info">
+              <strong>Senior UI/UX Designer</strong>
+              <p>Gazeus Games</p>
+              <p>Rio de Janeiro - Brazil (Remote)</p>
+              <p>2021</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE PROBLEM -->
+  <div class="problem-band problem-band--light reveal" style="background: #FFF4DC">
+    <div class="container">
+      <h2 class="section-title">Why We Needed Personas</h2>
+      <div class="body-text">
+        <p>We followed every step of our process for <a href="/work/buraco-pwf/">Play with Friends</a>, our remake of Buraco's invite-a-friend mode, and it still didn't take off. Players kept playing solo, mostly against bots:</p>
+      </div>
+      <div class="split-bar" role="img" aria-label="About 80% of matches were against bots and 20% online">
+        <span style="--v: 80%">80% against bots</span>
+        <span style="--v: 20%">20% online</span>
+      </div>
+      <div class="body-text" style="margin-top: 28px">
+        <p>Looking back, we found four reasons. Our initial metrics were wrong. We didn't really know who our players were: their age, their habits, what they wanted from the game. The high-fidelity prototype took so long to build that the team became resistant to changing it. And technical limits kept us from testing with real players.</p>
+        <p>We started with the one we could fix right away: getting to know our players.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROCESS -->
+  <section>
+    <div class="container">
+      <h2 class="section-title reveal">Research Process</h2>
+      <div class="body-text reveal">
+        <p>The research was for single-player, where most of the matches were. It ran in five steps, each one checking the step before it.</p>
+      </div>
+      <ol class="process-steps reveal" style="--step-color: #B36F00">
+        <li><strong>Surveys</strong><span>Existing personas, analytics and two rounds of player surveys</span></li>
+        <li><strong>Proto-personas</strong><span>Our first guess at who the players were</span></li>
+        <li><strong>Interviews</strong><span>10 players, one-on-one</span></li>
+        <li><strong>Axes &amp; clusters</strong><span>The patterns the interviews actually showed</span></li>
+        <li><strong>Personas</strong><span>Three profiles the team could design for</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FIRST GUESS: survey + proto-personas -->
+  <div class="benchmark-band">
+    <div class="container">
+      <h2 class="section-title reveal">Our First Guess</h2>
+      <div class="body-text reveal">
+        <p>We started from what Gazeus already knew: older personas, analytics and BI data. Then we ran two rounds of surveys, with thousands of players, to map our hypotheses: why they chose single-player or multiplayer, what bothered them and what kept them playing.</p>
+        <p>Asked which mode they played most, players split almost evenly between people and bots:</p>
+      </div>
+      <ul class="bar-list reveal" style="--bar-color: #F2AE00">
+        <li><span>Online, with people</span><i class="bar" style="--v: 100%"></i><b>47.9%</b></li>
+        <li><span>Play now, with bots</span><i class="bar" style="--v: 95.2%"></i><b>45.6%</b></li>
+        <li><span>Ranked</span><i class="bar" style="--v: 10.4%"></i><b>5%</b></li>
+        <li><span>With friends</span><i class="bar" style="--v: 3.1%"></i><b>&lt;2%</b></li>
+      </ul>
+      <div class="body-text reveal" style="margin-top: 28px">
+        <p>From the survey answers and Bartle's player types, we sketched a tree of motivations: playing for the game itself or for status, split into distraction, practice, interaction and competition. That gave us four proto-personas, two for each side of the game:</p>
+      </div>
+      <div class="proto-grid reveal" style="--proto-color: #B36F00">
+        <div class="proto-card">
+          <small>Single-player</small>
+          <h3>Michele</h3>
+          <span class="archetype">The Practical</span>
+          <p><q>A game is just a game: something to fill the time and have fun.</q></p>
+          <p>Plays a little whenever she can. Wants quick matches, pause and resume, and no one complaining about her moves.</p>
+        </div>
+        <div class="proto-card">
+          <small>Single-player</small>
+          <h3>Sérgio</h3>
+          <span class="archetype">The Artisan</span>
+          <p><q>Playing is a performance: it takes mastery.</q></p>
+          <p>Practises against bots and tests himself online. Winning matters less than playing beautifully.</p>
+        </div>
+        <div class="proto-card">
+          <small>Multiplayer</small>
+          <h3>Maria</h3>
+          <span class="archetype">The Party Maker</span>
+          <p>Loves bringing people together. Playing together matters more than winning, and toxic players ruin it for her.</p>
+        </div>
+        <div class="proto-card">
+          <small>Multiplayer</small>
+          <h3>Felipe</h3>
+          <span class="archetype">The Duelist</span>
+          <p>Looks for fair fights and measures his progress against other people. A player quitting mid-match ruins it for him.</p>
+        </div>
+      </div>
+      <blockquote class="pull-quote reveal" style="--quote-color: #F2AE00">
+        Very vocal, so she can seem a bigger slice of the audience than she really is.
+        <cite>From our notes on Maria, the social player.</cite>
+      </blockquote>
+    </div>
+  </div>
+
+  <!-- INTERVIEWS -->
+  <section>
+    <div class="container">
+      <h2 class="section-title reveal">Putting Them to the Test</h2>
+      <div class="body-text reveal">
+        <p>We took the single-player proto-personas, Michele and Sérgio, to one-on-one interviews. Recruiting players who fit the profiles took some filtering:</p>
+      </div>
+      <ul class="bar-list reveal" style="--bar-color: #B36F00">
+        <li><span>Contacts collected</span><i class="bar" style="--v: 100%"></i><b>128</b></li>
+        <li><span>Fit the profile</span><i class="bar" style="--v: 41.4%"></i><b>53</b></li>
+        <li><span>Approached on WhatsApp</span><i class="bar" style="--v: 27.3%"></i><b>35</b></li>
+        <li><span>Answered</span><i class="bar" style="--v: 16.4%"></i><b>21</b></li>
+        <li><span>Scheduled</span><i class="bar" style="--v: 14.8%"></i><b>19</b></li>
+        <li><span>Interviewed</span><i class="bar" style="--v: 7.8%"></i><b>10</b></li>
+      </ul>
+      <div class="body-text reveal" style="margin-top: 32px">
+        <p>Before each interview, we labelled the player as a Michele, a Sérgio or "not sure". After the interviews, those labels didn't hold. Here is where the same ten players ended up once we grouped them by what they actually told us:</p>
+      </div>
+      <div class="reveal" style="overflow-x: auto">
+        <table class="shift-table">
+          <thead>
+            <tr><th scope="col">Labelled before</th><th scope="col">Where they landed</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Michele (2)</td>
+              <td><span class="chip tone-blue">2 × Casual + Control + Spontaneity</span></td>
+            </tr>
+            <tr>
+              <td>Sérgio (4)</td>
+              <td><span class="chip tone-green">2 × Dedicated + Control</span><span class="chip tone-yellow">1 × Spontaneity + Dedicated</span><span class="chip tone-blue">1 × Casual + Control + Spontaneity</span></td>
+            </tr>
+            <tr>
+              <td>Not sure (4)</td>
+              <td><span class="chip tone-green">2 × Dedicated + Control</span><span class="chip tone-yellow">2 × Spontaneity + Dedicated</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="body-text reveal" style="margin-top: 28px">
+        <p>Many players we had filed under one persona turned out to be the other, and our "Sérgios" ended up in all three groups. The proto-personas weren't describing how these people actually played, so we had to rethink both profiles.</p>
+      </div>
+      <img class="image-shadow reveal" style="margin-top: 40px" src="/images/projects/br/affinity.png" alt="Affinity board from the interviews, in four areas. Motives to play: unwind and relax (8), keep an active mind (6), escape reality and fill time (3). Wanted experiences: realism like a real table (3), connection with others (3), nostalgia (2). Motives to keep playing: beat the bot as often as I can (5), laugh at how much smarter than the bot I am (2), make awesome plays (3). Playstyle: perfect for my needs (2), ever evolving (4); on rules, know them to use them fully (4), enjoy adapting to house rules (3)." loading="lazy" width="1087" height="732" />
+      <p class="caption reveal">Affinity board from the interviews. Numbers show how many of the ten players said each thing.</p>
+    </div>
+  </section>
+
+  <!-- AXES + CLUSTERS -->
+  <section class="color-band" style="--band-color: #3A2A10">
+    <div class="container">
+      <h2 class="section-title reveal">New Axes, Three Clusters</h2>
+      <div class="body-text reveal">
+        <p>Instead of squeezing players into the old profiles, we looked for the differences that actually separated them in the interviews. Two axes came out of it.</p>
+      </div>
+      <div class="axis-layout reveal">
+        <dl class="axis-defs">
+          <div>
+            <dt>Casual ↔ Dedicated</dt>
+            <dd><b>Casual</b> players stop midway and come back, playing while the coffee brews or at the dentist's. <b>Dedicated</b> players set their own challenges (win X in a row, no wildcards), care about performance and want recognition.</dd>
+          </div>
+          <div>
+            <dt>Control ↔ Spontaneity</dt>
+            <dd><b>Control</b> means rules that never change, a strategy that doesn't need updating, and impatience with slow players. <b>Spontaneity</b> means adapting and improvising, unexpected plays, and playing with strangers.</dd>
+          </div>
+        </dl>
+        <div class="axis-chart" role="img" aria-label="Chart of the ten interviewees on the two axes. Four sit in the Dedicated and Control corner, three in the Spontaneity and Dedicated corner, and three in a group that crosses from Casual and Control into Spontaneity.">
+          <span class="axis-label axis-label--top">Control</span>
+          <span class="axis-label axis-label--bottom">Spontaneity</span>
+          <span class="axis-label axis-label--left">Casual</span>
+          <span class="axis-label axis-label--right">Dedicated</span>
+          <i class="cluster tone-green" style="--x: 79%; --y: 18%; --w: 43%; --h: 30%"></i>
+          <i class="cluster tone-blue" style="--x: 26%; --y: 40%; --w: 30%; --h: 50%; --r: -30deg"></i>
+          <i class="cluster tone-yellow" style="--x: 69%; --y: 81%; --w: 26%; --h: 30%"></i>
+          <i class="dot tone-green" style="--x: 70%; --y: 8%"></i>
+          <i class="dot tone-green" style="--x: 94%; --y: 14%"></i>
+          <i class="dot tone-green" style="--x: 64%; --y: 23%"></i>
+          <i class="dot tone-green" style="--x: 84%; --y: 30%"></i>
+          <i class="dot tone-blue" style="--x: 12%; --y: 22%"></i>
+          <i class="dot tone-blue" style="--x: 40%; --y: 42%"></i>
+          <i class="dot tone-blue" style="--x: 42%; --y: 57%"></i>
+          <i class="dot tone-yellow" style="--x: 76%; --y: 70%"></i>
+          <i class="dot tone-yellow" style="--x: 76%; --y: 87%"></i>
+          <i class="dot tone-yellow" style="--x: 59%; --y: 92%"></i>
+        </div>
+      </div>
+      <div class="body-text reveal" style="margin-top: 16px">
+        <p>Plotted on those axes, the ten players formed three groups. For each group we listed the traits its members shared and checked who showed each one. The share of checked cells became the group's similarity score.</p>
+      </div>
+      <ul class="cluster-legend reveal">
+        <li class="tone-green"><strong>Dedicated + Control</strong>4 players · 75% of traits shared. Play in the gaps between tasks, stick to their own rules, and like the bot because it's fast.</li>
+        <li class="tone-yellow"><strong>Spontaneity + Dedicated</strong>3 players · 76% shared. Chain matches whenever their day has a predictable gap, see no point in the chat, and are open to new rules.</li>
+        <li class="tone-blue"><strong>Casual + Control + Spontaneity</strong>3 players · 87% shared. Play to relax but enjoy outsmarting the bot. Pause when life calls, and have no patience for other players.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PERSONAS -->
+  <section>
+    <div class="container">
+      <h2 class="section-title reveal">Meet Denise, Ester and Carlos</h2>
+      <div class="body-text reveal">
+        <p>Each cluster became a persona: a composite of the players in it, with quotes taken from the interviews.</p>
+      </div>
+
+      <div class="persona-list">
+        <article class="persona-card tone-green reveal">
+          <div class="persona-id">
+            <img src="/images/projects/br/denise.jpg" alt="Portrait used for the Denise persona" loading="lazy" />
+            <div>
+              <h3>Denise</h3>
+              <p>45 · Nurse · learned to play as a child</p>
+              <span class="persona-tag">Dedicated + Control</span>
+            </div>
+          </div>
+          <div class="persona-body">
+            <p>Denise works a lot, but she always squeezes in a quick game between tasks. Buraco is her stress reliever, and a nostalgic one: she learned it as a child with her father. She plays against bots because they're fast, and she has no interest in new rules. She plays the ones she grew up with.</p>
+            <div class="persona-traits">
+              <div class="trait-needs"><h4>Needs</h4><ul><li>Fill gaps across the day</li><li>Escape real-life problems</li><li>Opponents who play fast, so she plays bots</li></ul></div>
+              <div class="trait-frustrations"><h4>Frustrated by</h4><ul><li>Rules that differ from the ones she learned as a child</li></ul></div>
+              <div class="trait-wants"><h4>Wants</h4><ul><li>The feel of a real table</li></ul></div>
+            </div>
+            <p class="persona-quote">"Being able to play fast is essential for me. The other apps aren't like that."</p>
+          </div>
+        </article>
+
+        <article class="persona-card tone-yellow reveal">
+          <div class="persona-id">
+            <img src="/images/projects/br/ester.jpg" alt="Portrait used for the Ester persona" loading="lazy" />
+            <div>
+              <h3>Ester</h3>
+              <p>64 · Retired · plays with family and friends</p>
+              <span class="persona-tag">Spontaneity + Dedicated</span>
+            </div>
+          </div>
+          <div class="persona-body">
+            <p>Ester plays to pass the time and keep her mind active, chaining matches whenever her day has a gap, like an ad break in her soap opera. She used to play online, but the insults in the chat sent her back to the bots. Her favourite mode is STBL (<i lang="pt">Sem Trinca, Bate Limpo</i>: no sets, and you go out with a clean canasta), an exclusive mode the Gazeus team built to add challenge and depth. To her, it's the closest to playing at a real table.</p>
+            <div class="persona-traits">
+              <div class="trait-needs"><h4>Needs</h4><ul><li>Fill predictable idle moments</li><li>Exercise her brain</li></ul></div>
+              <div class="trait-frustrations"><h4>Frustrated by</h4><ul><li>Insults and harassment in the chat</li></ul></div>
+              <div class="trait-wants"><h4>Wants</h4><ul><li>Several matches back to back</li><li>Matches without the chat</li><li>New rule sets and modes</li></ul></div>
+            </div>
+            <p class="persona-quote">"I traded the unpredictability and variety of playing with other people for the safety of the bot."</p>
+          </div>
+        </article>
+
+        <article class="persona-card tone-blue reveal">
+          <div class="persona-id">
+            <img src="/images/projects/br/carlos.jpg" alt="Portrait used for the Carlos persona" loading="lazy" />
+            <div>
+              <h3>Carlos</h3>
+              <p>58 · Accountant · 5 years on Buraco Jogatina</p>
+              <span class="persona-tag">Casual + Control + Spontaneity</span>
+            </div>
+          </div>
+          <div class="persona-body">
+            <p>Carlos plays to relax, but he plays to think: he watches the bots, spots their patterns and builds tactics to beat them. He's even noticed that the bot on his right never lets anything useful go to the discard pile. When the phone rings he pauses and comes back later. He prefers playing alone and has no patience for a bad partner. He doesn't see himself as competitive, though.</p>
+            <div class="persona-traits">
+              <div class="trait-needs"><h4>Needs</h4><ul><li>Play to relax</li><li>Pause and resume matches</li></ul></div>
+              <div class="trait-frustrations"><h4>Frustrated by</h4><ul><li>Other players taking too long</li><li>Partners playing badly</li></ul></div>
+              <div class="trait-wants"><h4>Wants</h4><ul><li>Challenge, and room for new strategies</li><li>Reading his opponents' patterns</li></ul></div>
+            </div>
+            <p class="persona-quote">"I laugh at the bot's blunders, but if it were a person I'd be at their throat."</p>
+          </div>
+        </article>
+      </div>
+      <p class="caption reveal" style="margin-top: 24px">Personas are composites, not real players. Portraits are AI-generated (generated.photos).</p>
+    </div>
+  </section>
+
+  <!-- A DAY WITH EACH PERSONA -->
+  <div class="benchmark-band">
+    <div class="container">
+      <h2 class="section-title reveal">A Day with Each Persona</h2>
+      <div class="body-text reveal">
+        <p>From our reading of the interviews, each persona fits Buraco into their day in a different way:</p>
+      </div>
+      <div class="day-strips reveal">
+        <div class="day-hours" aria-hidden="true"><span><b>0h</b><b>6h</b><b>12h</b><b>18h</b><b>24h</b></span></div>
+        <div class="day-row tone-green">
+          <strong>Denise</strong>
+          <div class="day-track" role="img" aria-label="Five short sessions spread from morning to night">
+            <i style="--s: 29.5%; --w: 2.1%"></i><i style="--s: 53.3%; --w: 1.1%"></i><i style="--s: 62.9%; --w: 0.9%"></i><i style="--s: 78.3%; --w: 2.1%"></i><i style="--s: 87.7%; --w: 2.1%"></i>
+          </div>
+          <p>Short 15–30 minute sessions spread across the day, in breaks between tasks.</p>
+        </div>
+        <div class="day-row tone-yellow">
+          <strong>Ester</strong>
+          <div class="day-track" role="img" aria-label="Three long sessions: morning, afternoon and evening">
+            <i style="--s: 33.6%; --w: 4.2%"></i><i style="--s: 60.8%; --w: 6.3%"></i><i style="--s: 87.7%; --w: 4.2%"></i>
+          </div>
+          <p>Long sessions of back-to-back matches, in slots already built into her routine.</p>
+        </div>
+        <div class="day-row tone-blue">
+          <strong>Carlos</strong>
+          <div class="day-track" role="img" aria-label="Six very short sessions scattered through the day">
+            <i style="--s: 31.5%; --w: 2.1%"></i><i style="--s: 49.2%; --w: 1%"></i><i style="--s: 54.5%; --w: 2.1%"></i><i style="--s: 66.6%; --w: 1%"></i><i style="--s: 85.7%; --w: 1%"></i><i style="--s: 92%; --w: 1%"></i>
+          </div>
+          <p>Short sessions whenever he has free time, with the option to pause and deal with other things.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHAT IT CHANGED -->
+  <section>
+    <div class="container">
+      <h2 class="section-title reveal">What It Changed</h2>
+      <div class="body-text reveal">
+        <p>The personas became the team's shared picture of who actually plays Buraco: mostly people who play alone, against bots, in the gaps of their day. The features that followed were designed with them in mind.</p>
+      </div>
+      <ul class="outcome-grid reveal">
+        <li><strong>A safer chat</strong>Ester's frustration with insults turned into options to switch the chat off and to mute or report toxic players. I designed those screens (below).</li>
+        <li><strong>Talking to the right people</strong>Knowing who our players were changed how we wrote for our social media audience.</li>
+        <li><strong>A ranking system</strong>The personas, together with another UX study, were the basis for a ranking system. It was being designed but never shipped.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- A SAFER CHAT: the screens Paulo designed from the personas (UI in Portuguese) -->
+  <section class="color-band" style="--band-color: #3A2A10">
+    <div class="container">
+      <h2 class="section-title reveal">A Safer Chat</h2>
+      <div class="body-text reveal">
+        <p>Players like Ester didn't want to leave multiplayer because of the game. They left because of how people treated each other in it. These are the final mockups (the game's UI is in Portuguese).</p>
+      </div>
+
+      <h3 class="section-subtitle section-subtitle--light reveal" style="margin-top: 40px">In the match: mute, report and block</h3>
+      <div class="screen-grid reveal" style="--cols: 3">
+        <img src="/images/projects/br/chat-1.jpg" alt="In-match chat with a switch to turn the chat off. Tapping a player's avatar opens Mute player and Report player options" loading="lazy" width="540" height="960" />
+        <img src="/images/projects/br/chat-2.jpg" alt="In-match chat with a notice: you can now report players who are offensive, abusive or disrespectful by tapping their avatar" loading="lazy" width="540" height="960" />
+        <img src="/images/projects/br/chat-3.jpg" alt="Chat blocked: your chat was blocked for disrespectful behaviour, and you can't send messages for 1 week" loading="lazy" width="540" height="960" />
+      </div>
+
+      <h3 class="section-subtitle section-subtitle--light reveal" style="margin-top: 64px">Fair-play messages</h3>
+      <div class="screen-grid reveal" style="--cols: 4">
+        <img src="/images/projects/br/chat-4.jpg" alt="Announcement: players with disrespectful behaviour can now be reported, and action will be taken to keep fair play, with an I agree button" loading="lazy" width="540" height="960" />
+        <img src="/images/projects/br/chat-5.jpg" alt="Report verified: we checked your recent report about one or more players and applied the penalties. Thanks for making the chat healthier" loading="lazy" width="540" height="960" />
+        <img src="/images/projects/br/chat-6.jpg" alt="You were suspended: after a report about your chat behaviour, you're suspended from online mode for 1 week" loading="lazy" width="540" height="960" />
+        <img src="/images/projects/br/chat-7.jpg" alt="You were banned: after a report about your chat behaviour, a penalty was applied to your account" loading="lazy" width="540" height="960" />
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT I'D DO DIFFERENTLY -->
+  <div class="problem-band problem-band--light reveal" style="background: #FFF4DC">
+    <div class="container">
+      <h2 class="section-title">What I'd Do Differently</h2>
+      <div class="body-text">
+        <p>Play with Friends taught us the expensive way: we built a polished multiplayer feature for players we had assumed, while 80% of matches were against bots. The persona work flipped the order. Talk to players first, then design.</p>
+        <p>Even then, our first proto-personas didn't survive the interviews. Next time I'd get to the interviews sooner, before committing to any profile.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- THANKS + other projects (no-JS fallback; js/more-projects.js shuffles them) -->
+  <div class="thanks-section reveal">
+    <h3>Thanks for reading. ❤️</h3>
+    <p>You can also check these projects:</p>
+    <ul class="more-projects">
+      <li>
+        <a class="project-card project-card--mini shadow-green" href="/work/buraco-pwf/">
+          <img src="/images/thumbs/buraco-pwf.png" alt="Buraco: Play with Friends" loading="lazy" />
+        </a>
+      </li>
+      <li>
+        <a class="project-card project-card--mini shadow-blue" href="/work/paw-puzzles/">
+          <img src="/images/thumbs/paw-puzzles.png" alt="Paw Puzzles" loading="lazy" />
+        </a>
+      </li>
+      <li>
+        <a class="project-card project-card--mini shadow-pink" href="/work/fashion-match/">
+          <img src="/images/thumbs/fashion-match.png" alt="Fashion Match" loading="lazy" />
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="contact" tabindex="-1">
+    <div class="container">
+      <div class="divider"></div>
+      <div class="footer-inner">
+        <p class="footer-headline">Let's get in touch!</p>
+        <p class="footer-sub">
+          Feel free to send me a message on <a href="https://linkedin.com/in/paulosabino" target="_blank" rel="noopener">Linkedin</a>. 😊
+        </p>
+        <div class="social-row">
+          <a href="https://linkedin.com/in/paulosabino" target="_blank" rel="noopener" title="LinkedIn">
+            <img src="/images/social/linkedin.png" alt="LinkedIn" />
+          </a>
+          <a href="https://dribbble.com/neurose" target="_blank" rel="noopener" title="Dribble">
+            <img src="/images/social/dribbble.png" alt="Social" />
+          </a>
+          <a href="https://www.instagram.com/neurose/" target="_blank" rel="noopener" title="Instagram">
+            <img src="/images/social/instagram.png" alt="Social" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP: uses the page accent set on <body>. -->
+  <a href="#top" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </a>
+
+  <script>
+    // Fallback reveal for browsers without scroll-driven animations.
+    const fallbackReveal = matchMedia('(prefers-reduced-motion: no-preference)').matches &&
+      !CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
+    if (fallbackReveal) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+      }, { threshold: 0.1 });
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    }
+
+    // Back to top: show the button once the page has scrolled one screen height.
+    const bttSentinel = document.createElement('div');
+    bttSentinel.className = 'back-to-top-sentinel';
+    bttSentinel.setAttribute('aria-hidden', 'true');
+    document.body.append(bttSentinel);
+    new IntersectionObserver(([entry]) => {
+      document.documentElement.classList.toggle('scrolled', entry.boundingClientRect.top < 0);
+    }).observe(bttSentinel);
+  </script>
+
+  <!-- Shuffles the "other projects" suggestions on every visit -->
+  <script src="/js/more-projects.js" defer></script>
+
+  <!-- Tap an image shown smaller than its real size to view it full screen -->
+  <script src="/js/lightbox.js" defer></script>
+
+</body>
+</html>
