@@ -1364,7 +1364,7 @@ img.zoomable:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px
 .split-bar {
   display: flex;
   max-width: 720px;
-  margin-top: 20px;
+  margin: 20px auto 0;
   border-radius: 8px;
   overflow: hidden;
   border: 1px solid #E0B44A;
