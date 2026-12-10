@@ -11,6 +11,13 @@
   <link rel="icon" href="/images/icons/icon-512.png" type="image/png" sizes="512x512" />
   <link rel="apple-touch-icon" href="/images/icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="/css/style.css" />
+  <!-- Header intro plays once per browser session: later visits skip it -->
+  <script>
+    try {
+      if (sessionStorage.getItem('header-intro-seen')) document.documentElement.classList.add('intro-seen');
+      else sessionStorage.setItem('header-intro-seen', '1');
+    } catch (e) {}
+  </script>
   <!-- Profile photo flip: preload this page's picture, prefetch the other page's -->
   <link rel="preload" href="/images/hero-profile-photo.webp" as="image" />
   <link rel="prefetch" href="/images/profile-3d.webp" as="image" />
@@ -21,7 +28,7 @@
   <!-- HEADER -->
   <header id="top" tabindex="-1">
     <div class="container">
-      <div class="header-inner fade-up">
+      <div class="header-inner header-intro">
         <div class="header-brand">
           <div class="avatar-wrap">
             <img

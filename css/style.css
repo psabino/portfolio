@@ -1025,6 +1025,17 @@ footer {
   .fade-up:nth-child(4) { animation-delay: 0.35s; }
 }
 
+/* Homepage header: slides down into place, only on the first homepage
+   visit in a browser session (index.html adds .intro-seen after that) */
+@keyframes slideDown {
+  from { opacity: 0; translate: 0 -28px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .header-intro { animation: slideDown 0.65s ease 0.05s both; }
+  .intro-seen .header-intro { animation: none; }
+}
+
 /* Scroll reveals (.reveal on case studies, .card-reveal on the homepage).
    Content is visible by default; it's only hidden when motion is allowed
    and scripting is on, so it can never get stuck invisible without JS. */
